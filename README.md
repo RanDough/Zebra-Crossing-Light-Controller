@@ -27,7 +27,7 @@ A real-time, bare-metal pedestrian crossing control system engineered in **ARM T
 | **2** | `YELLOW_WARNING` | 5s | Solid Yellow | OFF | `--` | Traffic clearance buffer; crossing prohibited. |
 | **3** | `CROSSING_ACTIVE` | 50s | Solid Red | Solid Green | `60` → `11` | Slow acoustic pulse; one-time reset active while `t > 30s`. |
 | **4** | `CROSSING_BLINKING` | 10s | Blinking Red | Blinking Green | `10` → `00` | Fast acoustic/visual warning; button inputs ignored. |
-| **5** | `CROSSING_END` | Immediate | Solid Green | Solid Red | `--` | Resets flags and returns to `IDLE`.[cite: 3, 4, 8] |
+| **5** | `CROSSING_END` | Immediate | Solid Green | Solid Red | `--` | Resets flags and returns to `IDLE`.|
 
 ---
 
@@ -38,7 +38,7 @@ A real-time, bare-metal pedestrian crossing control system engineered in **ARM T
 * **Indicators:** 4× Traffic Light Modules (2× Vehicle, 2× Pedestrian — 12 LEDs total)
 * **Displays:** 4× 2-Digit Common-Cathode 7-Segment Displays (wired in parallel bus)
 * **Audio:** 2× Passive Buzzers driven via NPN transistors (`1kΩ` base resistors)
-* **Inputs & Passives:** 2× Tactile Push Buttons, `220Ω` current-limiting resistors, `10kΩ` pull-down resistors[cite: 1]
+* **Inputs & Passives:** 2× Tactile Push Buttons, `220Ω` current-limiting resistors, `10kΩ` pull-down resistors
 
 ### GPIO Register Mapping
 
@@ -49,6 +49,13 @@ A real-time, bare-metal pedestrian crossing control system engineered in **ARM T
 | **Pedestrian Signals (L/R)** | `PA5`, `PA7` | Push-Pull Output (`GPIOA_ODR`) | Green (`PA5`), Red (`PA7`) — hardware-inverted sync |
 | **7-Segment Data Bus (A–G)** | `PC0` – `PC6` | Push-Pull Output (`GPIOC_ODR`) | Lookup-table (`Digit_Table`) segment bitmasks |
 | **7-Segment Digit Select** | `PC8`, `PC9` | Push-Pull Output (`GPIOC_ODR`) | Tens (`PC8`) and Ones (`PC9`) multiplex switching |
-| **Acoustic Buzzers (L/R)** | `PB6` | Push-Pull Output (`GPIOB_ODR`) | Software-generated PWM square-wave tones[cite: 1, 2, 6, 7, 12] |
+| **Acoustic Buzzers (L/R)** | `PB6` | Push-Pull Output (`GPIOB_ODR`) | Software-generated PWM square-wave tones |
 
 ---
+## Documentation
+
+A more detailed version of the project is available in the [Complete Report](Report.pdf).
+
+## License
+
+MIT License - see LICENSE file for details
