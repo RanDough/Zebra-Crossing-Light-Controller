@@ -2,6 +2,9 @@
 
 A real-time, bare-metal pedestrian crossing control system engineered in **ARM Thumb Assembly** on an **STM32F446RE (ARM Cortex-M4)** microcontroller. Designed without high-level HAL abstractions, the system manages synchronized multi-directional traffic signals, multiplexed 7-segment countdown displays, acoustic alerts and a safety-gated timer reset mechanism.
 
+> **Coursework:** *KIE2010 Microprocessors & Microcontroller* — Department of Electrical Engineering, Universiti Malaya  
+> **Author:** Saran Kumar
+
 [![Demo Video](https://img.shields.io/badge/YouTube-Hardware_Demo-red?style=for-the-badge&logo=youtube)](https://youtu.be/AdMRRTx3-2c?si=heLpJ8tY3gag6iy3)
 
 <img width="1280" height="630" alt="telegram-cloud-photo-size-5-6102561899967878623-y" src="https://github.com/user-attachments/assets/23251160-1f65-4d4b-8579-666276648ad3" />
